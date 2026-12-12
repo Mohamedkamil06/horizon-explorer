@@ -2,6 +2,7 @@ import { Ionicons } from "@expo/vector-icons";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import Head from "expo-router/head";
 
 import {
   AppState,
@@ -624,6 +625,25 @@ export default function Home() {
 
   return (
     <SafeAreaView style={styles.container}>
+      <Head>
+        <title>Amina Studio | Mohamed Kamil – Technology & Projects</title>
+        <meta
+          name="description"
+          content="Explore Amina Studio, the digital home of Mohamed Kamil. Discover technology projects, engineering innovation, web development and Horizon Explorer."
+        />
+        <link rel="canonical" href="https://www.aminastudio.space/" />
+        <meta property="og:title" content="Amina Studio | Mohamed Kamil – Technology & Projects" />
+        <meta
+          property="og:description"
+          content="Explore technology projects, engineering innovation, web development and Horizon Explorer by Mohamed Kamil."
+        />
+        <meta property="og:url" content="https://www.aminastudio.space/" />
+        <meta name="twitter:title" content="Amina Studio | Mohamed Kamil" />
+        <meta
+          name="twitter:description"
+          content="Technology projects, engineering innovation, web development and Horizon Explorer."
+        />
+      </Head>
       {isDesktop ? (
         <View style={styles.desktopLayout}>
           {sidebarVisible && sidebar}
