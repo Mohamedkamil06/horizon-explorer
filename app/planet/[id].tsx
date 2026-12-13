@@ -17,6 +17,13 @@ import {
 } from "react-native";
 
 import { Colors } from "../../constants/colors";
+import { planets } from "../../constants/planets";
+
+export function generateStaticParams() {
+  return planets.map((planet) => ({
+    id: planet.name.toLowerCase(),
+  }));
+}
 
 const planetData: any = {
   Mercury: {
